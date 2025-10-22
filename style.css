@@ -1,0 +1,101 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+#container{
+    background-image: url(./images/background2.gif);
+    height: 100vh;
+    width: 100%;
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+}
+ .char{
+     position: absolute;
+     bottom: 10px;
+     height: 200px;
+     
+     object-fit: contain;
+}
+#char1{
+    left: 10px; 
+}
+
+ #char2{
+    right: 10px ;
+    height: 250px;
+    transform: scaleX(-1);
+    
+}
+/* ______________________________________________- */
+body {
+  margin: 0;
+  padding: 0;
+  background: black;
+  color: white;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+h1{
+    font-size: 70px;
+}
+#startScreen {
+    background-image: url(./images/background3.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#characterSelect {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 20px;
+}
+
+.selectChar {
+   /* width: 150px; */
+  height: 150px;
+  cursor: pointer;
+  border: 2px solid white;
+  border-radius: 10px;
+  transition: transform 0.3s, border-color 0.3s;
+}
+#selectChar1{
+  /* width: 100px; */
+  height: 150px;
+  box-sizing: border-box;
+  padding: 22px;
+  padding-right: 25px;
+  padding-left: 25px;
+
+}
+.selectChar:hover {
+  transform: scale(1.1);
+  border-color: gold;
+}
+
+/* Game Screen */
+#container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background: url('./images/bg.jpg') no-repeat center/cover;
+  overflow: hidden;
+}
+
+.char {
+  position: absolute;
+  bottom: 0;
+  height: 200px;
+}
+
+#char1 { left: 50px; }
+#char2 { right: 50px; } 
